@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "sent": 13,
   "replied": 2,
   "call": 1,
@@ -9,13 +9,13 @@
       "co": "MARC",
       "to": "aaron@marcprop.com",
       "status": "replied",
-      "note": "replied by dean@marcprop.com; call booked Nov 2 9:30am–10am EST with Dean Fahy"
+      "note": "replied from dean@marcprop.com; call booked: Scarlett & Dean Fahy Mon Nov 2 2026 9:30-10am EST"
     },
     {
       "co": "BOB",
       "to": "contact@joinbob.ai",
       "status": "replied",
-      "note": "replied by tommy@joinbob.ai and adam@joinbob.ai"
+      "note": "replied from tommy@joinbob.ai and adam@joinbob.ai (Scarlett and Adam Wininger thread)"
     },
     {
       "co": "Fragment Data",
@@ -57,7 +57,7 @@
       "co": "Vera Health",
       "to": "taieb@verahealth.ai",
       "status": "sent",
-      "note": "no reply yet - follow up"
+      "note": "no reply yet - follow up (also sent to maxime@verahealth.ai)"
     },
     {
       "co": "Broccoli AI",
@@ -72,7 +72,7 @@
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Mural",
+      "co": "Mural Pay",
       "to": "start@muralpay.com",
       "status": "sent",
       "note": "no reply yet - follow up"
