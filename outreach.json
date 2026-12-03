@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "sent": 13,
   "replied": 2,
   "call": 1,
@@ -31,13 +31,13 @@
     },
     {
       "co": "FinPilot",
-      "to": "lakshaychauhan@finpilot.ai",
+      "to": "lakshay.chauhan@finpilot.ai",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
     {
       "co": "FinPilot",
-      "to": "brandonpelfrey@finpilot.ai",
+      "to": "brandon.pelfrey@finpilot.ai",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
