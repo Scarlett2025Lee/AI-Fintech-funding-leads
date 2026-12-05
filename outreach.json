@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sent": 13,
   "replied": 2,
-  "call": 2,
+  "call": 1,
   "rate": "15%",
   "rows": [
     {
       "co": "MARC",
       "to": "aaron@marcprop.com",
       "status": "replied",
-      "note": "replied by Dean Fahy; call booked Nov 2 2026 9:30am EST"
+      "note": "replied by dean@marcprop.com; call booked Nov 2 9:30am–10am EST with Dean Fahy"
     },
     {
       "co": "BOB",
       "to": "contact@joinbob.ai",
       "status": "replied",
-      "note": "replied by Adam Wininger; call booked (rescheduled to Tuesday)"
+      "note": "replied by tommy@joinbob.ai (thread) and adam@joinbob.ai (new thread: Scarlett and Adam Wininger)"
     },
     {
       "co": "Fragment Data",
