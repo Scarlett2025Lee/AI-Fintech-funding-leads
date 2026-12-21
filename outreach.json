@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "sent": 13,
   "replied": 2,
-  "call": 1,
+  "call": 2,
   "rate": "15%",
   "rows": [
     {
       "co": "BOB",
       "to": "contact@joinbob.ai",
       "status": "replied",
-      "note": "replied (Adam, Tommy); Calendly shared, slot booked per Scarlett's reply - no calendar invite found in inbox"
+      "note": "replied (Adam, Tommy); call booked, rescheduled to a Tuesday 9am"
     },
     {
       "co": "MARC",
       "to": "aaron@marcprop.com",
       "status": "replied",
-      "note": "replied (Dean Fahy); call booked - calendar invitation for Nov 2 9:30am EST"
+      "note": "replied (Dean); call booked - calendar invite Nov 2 9:30am EST"
     },
     {
       "co": "Finpilot",
@@ -30,13 +30,13 @@
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Fragment Data",
+      "co": "Fragment",
       "to": "frank@fragmentdata.com",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Fragment Data",
+      "co": "Fragment",
       "to": "pranav@fragmentdata.com",
       "status": "sent",
       "note": "no reply yet - follow up"
