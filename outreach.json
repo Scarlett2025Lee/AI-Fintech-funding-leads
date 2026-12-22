@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "sent": 13,
   "replied": 2,
   "call": 2,
@@ -9,13 +9,13 @@
       "co": "BOB",
       "to": "contact@joinbob.ai",
       "status": "replied",
-      "note": "replied (Adam, Tommy); call booked, rescheduled to a Tuesday 9am"
+      "note": "replied - call booked (Adam, rescheduled to Tuesday 9am); Tommy also replied"
     },
     {
       "co": "MARC",
       "to": "aaron@marcprop.com",
       "status": "replied",
-      "note": "replied (Dean); call booked - calendar invite Nov 2 9:30am EST"
+      "note": "replied - call booked (calendar invite Nov 2 9:30am from Dean Fahy)"
     },
     {
       "co": "Finpilot",
