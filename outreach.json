@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sent": 13,
   "replied": 2,
   "call": 2,
@@ -9,13 +9,13 @@
       "co": "BOB",
       "to": "contact@joinbob.ai",
       "status": "replied",
-      "note": "replied by Adam and Tommy; call booked"
+      "note": "replied (Adam & Tommy); call booked, rescheduled to Tuesday 9am"
     },
     {
       "co": "MARC",
       "to": "aaron@marcprop.com",
       "status": "replied",
-      "note": "replied by Dean; calendar invite received (Nov 2 call)"
+      "note": "replied (Dean Fahy); calendar invitation received for Nov 2 9:30am EST - call booked"
     },
     {
       "co": "Finpilot",
@@ -38,12 +38,6 @@
     {
       "co": "Fragment",
       "to": "pranav@fragmentdata.com",
-      "status": "sent",
-      "note": "no reply yet - follow up"
-    },
-    {
-      "co": "Fragment",
-      "to": "varun@fragment.dev",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
@@ -80,6 +74,12 @@
     {
       "co": "Prism Data",
       "to": "careers@prismdata.com",
+      "status": "sent",
+      "note": "no reply yet - follow up"
+    },
+    {
+      "co": "Fragment",
+      "to": "varun@fragment.dev",
       "status": "sent",
       "note": "no reply yet - follow up"
     }
