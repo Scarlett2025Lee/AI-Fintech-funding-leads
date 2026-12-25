@@ -1,73 +1,41 @@
 {
   "week": {
-    "range": "2026-12-11 - 2026-12-18",
+    "range": "2026-12-18 - 2026-12-25",
     "tz": "US Eastern"
   },
-  "qualified": 4,
+  "qualified": 2,
   "companies": [
     {
-      "name": "Starlight",
-      "sector": "Fintech",
-      "desc": "Helps banks and credit unions identify which government benefits and financial-assistance programs their members qualify for and guides them through applications inside banking apps; 20+ financial-institution partners.",
-      "amount": "Seed · $5.3M",
-      "announced": "2026-12-16",
-      "investors": "Castle Creek Launchpad (lead); Capital One Ventures; Commerce Ventures; TruStage Ventures; NextLadder Ventures; Acumen America; Robin Hood Foundation; Gratitude Ventures",
-      "hq": "New York, NY",
-      "website": "-",
-      "email": "none found",
-      "founder": "Shreenath Regunathan (founder/CEO)",
-      "tag": "cold",
-      "tracks": [],
-      "hiring": "Couldn't confirm any open roles (no careers page reachable this run); use of funds is nationwide expansion to financial institutions.",
-      "fit": "Fintech infrastructure sold to credit unions; expansion to FIs nationwide implies partnerships/GTM and data work ahead; pitch a GTM or DA internship around partner onboarding and member-impact analytics."
-    },
-    {
-      "name": "Coinflow",
-      "sector": "Fintech",
-      "desc": "Payments infrastructure letting merchants accept cards/wires/local methods and settle or pay out via stablecoins; positioning for AI-agent commerce payouts.",
-      "amount": "Growth round (Series B per Dealroom; other outlets say 'strategic round') · $42M ($70M+ total)",
-      "announced": "2026-12-16",
-      "investors": "HSG (lead); Cohen Private Ventures; Lightspeed Faction",
-      "hq": "Chicago, IL",
-      "website": "-",
-      "email": "none found",
-      "founder": "Daniel Lev (CEO, per press coverage)",
-      "tag": "cold",
-      "tracks": [],
-      "hiring": "Couldn't confirm any open roles; ~100 employees reported.",
-      "fit": "Round label is inconsistent across sources (stage unverified, treat as borderline Series B); stablecoin payments scaling to new markets suggests BD/GTM and analytics needs."
-    },
-    {
-      "name": "Aurascape",
+      "name": "Pickle",
       "sector": "AI",
-      "desc": "AI security platform ('Zero Bypass') that observes and enforces policy on enterprise AI/agent activity under one policy engine; founded by ex-Palo Alto Networks/Zscaler leaders.",
-      "amount": "Series B · $55M ($100M+ total)",
-      "announced": "2026-12-15",
-      "investors": "Seligman Ventures and Mayfield (co-leads; one outlet names Seligman only); Menlo Ventures; Celesta; CrossPoint Capital",
-      "hq": "Santa Clara, CA",
-      "website": "-",
-      "email": "none found",
-      "founder": "Moinul Khan (founder/CEO)",
-      "tag": "cold",
-      "tracks": [],
-      "hiring": "Coverage says proceeds go to scaling the go-to-market org (sales, customer success, channel) but I couldn't confirm specific open PM/GTM/DA postings.",
-      "fit": "Stated GTM-org build-out (headcount ~61 to ~110 per one aggregator, unverified) makes a GTM/PM intern pitch timely."
-    },
-    {
-      "name": "Freebuff",
-      "sector": "AI",
-      "desc": "Free, ad-supported AI assistant and coding agent; funds free AI tools through advertising.",
-      "amount": "Series A · $13.3M ($15M total)",
-      "announced": "2026-12-15",
-      "investors": "Standard Capital (lead); Y Combinator; Vercel; Pioneer",
+      "desc": "Personal AI agent that completes tasks across websites and apps (calls, reservations, shopping) with user approval; 1M+ monthly users in Korea.",
+      "amount": "Series A · $73M",
+      "announced": "2026-12-22",
+      "investors": "Altos Ventures (lead); HongShan; Y Combinator; NFX",
       "hq": "San Francisco, CA",
       "website": "-",
       "email": "none found",
       "founder": "",
       "tag": "cold",
       "tracks": [],
-      "hiring": "Use of funds is hiring and marketing; a third-party salary site lists a Head of Growth (SF) but I couldn't verify it on a company or job board, so not counted as a match.",
-      "fit": "Ad-supported model plus stated marketing/hiring push suggests growth and analytics roles; very small team, so pitch growth/DA intern directly."
+      "hiring": "Couldn't confirm any open roles (company site not reachable this run)",
+      "fit": "Large Series A and fast user growth; likely scaling product and growth, but unverified. Pitch PM/GTM internship."
+    },
+    {
+      "name": "Clixie AI",
+      "sector": "AI",
+      "desc": "AI-powered interactive video platform.",
+      "amount": "Seed · $1M",
+      "announced": "2026-12-22",
+      "investors": "CitySide Ventures; Birmingham Angels syndicate",
+      "hq": "Ann Arbor, MI",
+      "website": "-",
+      "email": "none found",
+      "founder": "",
+      "tag": "cold",
+      "tracks": [],
+      "hiring": "Couldn't confirm any open roles (company site not reachable this run)",
+      "fit": "Very early seed-stage team; small team may welcome a generalist PM/GTM intern."
     }
   ]
 }
