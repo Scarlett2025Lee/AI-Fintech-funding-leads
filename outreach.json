@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "sent": 13,
   "replied": 2,
-  "call": 2,
+  "call": 1,
   "rate": "15%",
   "rows": [
-    {
-      "co": "BOB",
-      "to": "contact@joinbob.ai",
-      "status": "replied",
-      "note": "replied (Adam, Tommy) / call booked, rescheduled to a Tuesday 9am"
-    },
     {
       "co": "MARC",
       "to": "aaron@marcprop.com",
       "status": "replied",
-      "note": "replied (Dean Fahy) / calendar invitation for Nov 2 9:30am"
+      "note": "replied; call booked (calendar invite from Dean Fahy, Nov 2 9:30am EST)"
+    },
+    {
+      "co": "BOB",
+      "to": "contact@joinbob.ai",
+      "status": "replied",
+      "note": "replied (Adam, Tommy); call scheduled/rescheduled with Adam, not counted as invite"
     },
     {
       "co": "Finpilot",
-      "to": "lakshay.chauhan@finpilot.ai",
+      "to": "lakshaychauhan@gmail.com, lakshay.chauhan@finpilot.ai",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
@@ -30,20 +30,20 @@
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Fragment (fragmentdata.com)",
-      "to": "frank@fragmentdata.com",
+      "co": "Fragment Data",
+      "to": "frank@fragmentdata.com, franklozinski@gmail.com",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Fragment (fragmentdata.com)",
-      "to": "pranav@fragmentdata.com",
+      "co": "Fragment Data",
+      "to": "pranav@fragmentdata.com, pranavamulgund@gmail.com",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
     {
       "co": "Vera Health",
-      "to": "taieb@verahealth.ai",
+      "to": "taieb@verahealth.ai, maxime@verahealth.ai",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
@@ -78,7 +78,7 @@
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Fragment (fragment.dev)",
+      "co": "Fragment",
       "to": "varun@fragment.dev",
       "status": "sent",
       "note": "no reply yet - follow up"
