@@ -8,6 +8,7 @@ Weekly lists of recently funded AI and fintech startups — US only, pre-seed th
 
 | Week ending | Companies | Hiring-match | File |
 |-------------|-----------|--------------|------|
+| 2027-01-01 | 0 | 0 | [weeks/2027-01-01.md](weeks/2027-01-01.md) |
 | 2026-12-25 | 2 | 0 | [weeks/2026-12-25.md](weeks/2026-12-25.md) |
 | 2026-12-18 | 4 | 0 | [weeks/2026-12-18.md](weeks/2026-12-18.md) |
 | 2026-12-11 | 7 | 3 | [weeks/2026-12-11.md](weeks/2026-12-11.md) |
