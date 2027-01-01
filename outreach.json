@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sent": 13,
   "replied": 2,
-  "call": 1,
+  "call": 2,
   "rate": "15%",
   "rows": [
     {
       "co": "MARC",
       "to": "aaron@marcprop.com",
       "status": "replied",
-      "note": "replied; call booked (calendar invite from Dean Fahy, Nov 2 9:30am EST)"
+      "note": "replied / call booked (calendar invitation from Dean Fahy)"
     },
     {
       "co": "BOB",
       "to": "contact@joinbob.ai",
       "status": "replied",
-      "note": "replied (Adam, Tommy); call scheduled/rescheduled with Adam, not counted as invite"
+      "note": "replied / call booked (Adam Wininger, rescheduled to Tuesday)"
     },
     {
       "co": "Finpilot",
-      "to": "lakshaychauhan@gmail.com, lakshay.chauhan@finpilot.ai",
+      "to": "lakshay.chauhan@finpilot.ai",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
@@ -31,19 +31,19 @@
     },
     {
       "co": "Fragment Data",
-      "to": "frank@fragmentdata.com, franklozinski@gmail.com",
+      "to": "frank@fragmentdata.com",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
     {
       "co": "Fragment Data",
-      "to": "pranav@fragmentdata.com, pranavamulgund@gmail.com",
+      "to": "pranav@fragmentdata.com",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
     {
       "co": "Vera Health",
-      "to": "taieb@verahealth.ai, maxime@verahealth.ai",
+      "to": "taieb@verahealth.ai",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
