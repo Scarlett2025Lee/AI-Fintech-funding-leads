@@ -1,21 +1,21 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "sent": 13,
   "replied": 2,
   "call": 2,
   "rate": "15%",
   "rows": [
     {
-      "co": "MARC",
-      "to": "aaron@marcprop.com",
-      "status": "replied",
-      "note": "replied / call booked (calendar invitation from Dean Fahy)"
-    },
-    {
       "co": "BOB",
       "to": "contact@joinbob.ai",
       "status": "replied",
-      "note": "replied / call booked (Adam Wininger, rescheduled to Tuesday)"
+      "note": "replied / call booked (Adam, Tommy replied; call rescheduled to Tuesday)"
+    },
+    {
+      "co": "MARC",
+      "to": "aaron@marcprop.com",
+      "status": "replied",
+      "note": "replied / call booked (calendar invite from Dean Fahy, Nov 2 9:30am EST)"
     },
     {
       "co": "Finpilot",
@@ -30,13 +30,13 @@
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Fragment Data",
+      "co": "Fragment",
       "to": "frank@fragmentdata.com",
       "status": "sent",
       "note": "no reply yet - follow up"
     },
     {
-      "co": "Fragment Data",
+      "co": "Fragment",
       "to": "pranav@fragmentdata.com",
       "status": "sent",
       "note": "no reply yet - follow up"
